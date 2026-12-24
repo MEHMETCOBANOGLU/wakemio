@@ -12,8 +12,16 @@ header img { width: 56px; height: 56px; border-radius: 13px; box-shadow: 0 0 24p
 h1 { font-size: 28px; margin: 0; }
 h2 { font-size: 19px; margin: 32px 0 8px; color: #6CCBFF; }
 p, li { color: #C9D7EE; }
+ul, ol { padding-left: 22px; }
+li { margin: 4px 0; }
 a { color: #6CCBFF; }
 .muted { color: #8FA6CC; font-size: 14px; }
+.store {
+  display: inline-block; margin: 0 0 8px; padding: 12px 22px;
+  background: #6CCBFF; color: #081430; font-weight: 600;
+  border-radius: 12px; text-decoration: none;
+}
+.store:focus-visible { outline: 2px solid #EFF5FF; outline-offset: 2px; }
 hr { border: 0; border-top: 1px solid rgba(120, 190, 255, 0.25); margin: 40px 0; }
 
 /* Navbar: sayfa linkleri solda, dil seçici sağda */

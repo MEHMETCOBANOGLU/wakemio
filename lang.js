@@ -1,5 +1,5 @@
 // Dil seçimi: ?lang= > kayıtlı seçim > tarayıcı dili > İngilizce.
-// Uygulamayla aynı kural: Basitleştirilmiş Çince desteklenmiyor, İngilizce açılır.
+// Site beş dilde; uygulamanın diğer dilleri (fr, de, it, es, pt-BR, zh-Hans) burada İngilizce açılır.
 (function () {
   var LANGS = ['en', 'tr', 'ja', 'ko', 'zh-Hant'];
   var root = document.documentElement;
