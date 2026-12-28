@@ -22,38 +22,38 @@
   <meta property="og:title" content="WakeMio — Privacy Policy">
   <meta property="og:description" content="WakeMio privacy policy: no account, no analytics, no personal data collected. Your alarms stay on your iPhone.">
   <meta property="og:image" content="https://mehmetcobanoglu.github.io/wakemio/icon.png">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=2">
   <script src="lang.js" defer></script>
 </head>
 <body>
-<main>
-  <div class="topbar">
-    <nav class="pages" aria-label="WakeMio">
-      <a href="./">Home</a>
-      <a href="privacy.html" aria-current="page">Privacy</a>
-      <a href="support.html">Support</a>
-    </nav>
-    <nav class="langs" aria-label="Language">
-      <a href="privacy.html" lang="en" hreflang="en" aria-current="true">English</a>
-      <a href="tr/privacy.html" lang="tr" hreflang="tr">Türkçe</a>
-      <a href="ja/privacy.html" lang="ja" hreflang="ja">日本語</a>
-      <a href="ko/privacy.html" lang="ko" hreflang="ko">한국어</a>
-      <a href="zh-hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-    </nav>
-  </div>
+<div class="topbar">
+  <a class="brand" href="./" aria-hidden="true" tabindex="-1"><img src="icon.png" alt="" width="36" height="36"></a>
+  <nav class="pages" aria-label="WakeMio">
+    <a href="./">Home</a>
+    <a href="privacy.html" aria-current="page">Privacy</a>
+    <a href="support.html">Support</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <a href="privacy.html" lang="en" hreflang="en" aria-current="true">English</a>
+    <a href="tr/privacy.html" lang="tr" hreflang="tr">Türkçe</a>
+    <a href="ja/privacy.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="ko/privacy.html" lang="ko" hreflang="ko">한국어</a>
+    <a href="zh-hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  </nav>
+</div>
 
-  <header>
-    <img src="icon.png" alt="WakeMio">
-    <h1>Privacy Policy</h1>
-  </header>
+<main>
+  <h1>Privacy Policy</h1>
 
   <p>WakeMio does not collect, store or share any personal data. No account is required.</p>
 
   <h2>Data on your device</h2>
   <p>Your alarms and settings are stored only on your device and are deleted when you delete the app. The app does not connect to the internet and uses no analytics, advertising or tracking tools.</p>
+  <p>The app keeps a few counters on your device, such as how many alarms rang in your headphones. If you write to us, you can choose to add them as a short report. You see the whole report first, and it leaves your phone only when you send the email yourself.</p>
 
   <h2>Permissions</h2>
-  <p>The app only asks for the permissions it needs: notifications, system alarms (AlarmKit), Live Activities, and motion for the shake-to-wake mission. None of them send any data off your device.</p>
+  <p>The app only asks for the permissions it needs: notifications, system alarms (AlarmKit), Live Activities, motion for the shake-to-wake mission and for naps that ring when the phone moves, and location for naps that ring near your stop. Location is used only while such a nap is running or when you save a stop. Your stops stay on your device. None of these send any data off your device.</p>
 
   <h2>Children</h2>
   <p>WakeMio collects no data from anyone, including children.</p>
@@ -61,7 +61,7 @@
   <h2>Contact</h2>
   <p>Questions: <a href="mailto:mehmett_ceng@hotmail.com">mehmett_ceng@hotmail.com</a></p>
 
-  <p class="muted">Last updated: December 27, 2026</p>
+  <p class="muted">Last updated: December 28, 2026</p>
 </main>
 </body>
 </html>

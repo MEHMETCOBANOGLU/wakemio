@@ -54,52 +54,89 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="../assets/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=2">
   <script src="../lang.js" defer></script>
 </head>
-<body>
+<body class="home">
+<div class="topbar">
+  <a class="brand" href="./" aria-hidden="true" tabindex="-1"><img src="../icon.png" alt="" width="36" height="36"></a>
+  <nav class="pages" aria-label="WakeMio">
+    <a href="./" aria-current="page">ホーム</a>
+    <a href="privacy.html">プライバシー</a>
+    <a href="support.html">サポート</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <a href="../" lang="en" hreflang="en">English</a>
+    <a href="../tr/" lang="tr" hreflang="tr">Türkçe</a>
+    <a href="../ja/" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+    <a href="../ko/" lang="ko" hreflang="ko">한국어</a>
+    <a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  </nav>
+</div>
+
 <main>
-  <div class="topbar">
-    <nav class="pages" aria-label="WakeMio">
-      <a href="./" aria-current="page">ホーム</a>
-      <a href="privacy.html">プライバシー</a>
-      <a href="support.html">サポート</a>
-    </nav>
-    <nav class="langs" aria-label="Language">
-      <a href="../" lang="en" hreflang="en">English</a>
-      <a href="../tr/" lang="tr" hreflang="tr">Türkçe</a>
-      <a href="../ja/" lang="ja" hreflang="ja" aria-current="true">日本語</a>
-      <a href="../ko/" lang="ko" hreflang="ko">한국어</a>
-      <a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-    </nav>
-  </div>
-
-  <header>
-    <img src="../icon.png" alt="WakeMio" width="56" height="56">
-    <h1>WakeMio: イヤホンだけで鳴るiPhoneの目覚まし</h1>
+  <header class="hero">
+    <div class="room" id="room">
+      <img id="room-still" src="../assets/room-still.webp" width="1400" height="1225" fetchpriority="high" alt="夜の寝室。ヘッドホンをつけた女性が目を覚まし、隣のパートナーは眠ったまま">
+    </div>
+    <canvas id="room-canvas" aria-hidden="true"></canvas>
+    <div class="hero-text">
+      <h1>WakeMio: <em>イヤホンだけで</em>鳴るiPhoneの目覚まし</h1>
+      <p><strong>イヤホンだけで鳴るアラーム。</strong>隣の人を起こさずに起きられます。電車で乗り過ごさずに仮眠もできます。</p>
+      <p><a class="store" href="https://apps.apple.com/app/id6826152578">App Storeでダウンロード</a></p>
+    </div>
   </header>
-  <p>
-    <a class="store" href="https://apps.apple.com/app/id6826152578">App Storeでダウンロード</a>
-  </p>
 
-  <p><strong>イヤホンだけで鳴るアラーム。</strong>隣の人を起こさずに起きられます。電車で乗り過ごさずに仮眠もできます。イヤホンが外れたら選んだバックアップに切り替わります：バイブ+フラッシュのみ、まず静かに次にスピーカー、またはすぐにスピーカー。</p>
-  <h2>こんな場面で</h2>
-  <ul>
-    <li>眠っているパートナーや赤ちゃん、ルームメイトの隣で。あなただけが起きられます。</li>
-    <li>電車やバスで。仮眠タイマーが降りる駅の前に起こします。</li>
-    <li>オフィスや図書館で。まわりに聞こえない20分の仮眠。</li>
-    <li>相部屋で。寮、ホステル、カプセルホテル、ネットカフェ。</li>
-  </ul>
-  <h2>使い方</h2>
-  <ol>
-    <li>イヤホンをつけて、アラームか仮眠タイマー（10〜90分）を設定します。</li>
-    <li>時刻になると、音はイヤホンだけでゆっくり大きくなります。1回押すと停止、2回押すとスヌーズ。</li>
-    <li>イヤホンが使えないときは、選んだバックアップに切り替わります。</li>
-  </ol>
-  <h2>標準のアラームとの違い</h2>
-  <p>iPhoneの時計アプリのアラームは、イヤホンをつないでいてもスピーカーからも鳴ります。WakeMioは音をイヤホンだけにとどめ、本当にそうだったかを後から確認できます。起床の記録に各アラームが残ります。</p>
-  <h2>プライバシー</h2>
-  <p>アカウント不要、広告なし、データ収集なし。アラームと起床の記録はiPhoneの中だけに保存されます。</p>
+  <section class="places">
+    <h2>こんな場面で</h2>
+    <ul>
+      <li><img src="../assets/scene-bed.webp" width="900" height="1200" loading="lazy" alt=""><p>眠っているパートナーや赤ちゃん、ルームメイトの隣で。あなただけが起きられます。</p></li>
+      <li><img src="../assets/scene-tram.webp" width="900" height="1200" loading="lazy" alt=""><p>電車やバスで。仮眠タイマーが降りる駅の前に起こします。</p></li>
+      <li><img src="../assets/scene-library.webp" width="900" height="1200" loading="lazy" alt=""><p>オフィスや図書館で。まわりに聞こえない20分の仮眠。</p></li>
+      <li><img src="../assets/scene-capsule.webp" width="900" height="1200" loading="lazy" alt=""><p>相部屋で。寮、ホステル、カプセルホテル、ネットカフェ。</p></li>
+    </ul>
+  </section>
+
+  <section class="how">
+    <h2>使い方</h2>
+    <ol>
+      <li>
+        <div class="phone"><img src="../assets/screen-home-ja.webp" width="620" height="1187" loading="lazy" alt="WakeMioのホーム画面。AirPodsに接続中、次のアラームは午前6:30"></div>
+        <p>イヤホンをつけて、アラームか仮眠タイマー（10〜90分）を設定します。</p>
+      </li>
+      <li>
+        <div class="phone"><img src="../assets/screen-ringing-ja.webp" width="620" height="1187" loading="lazy" alt="6:30のアラームが鳴っている画面。「静かに鳴っています・AirPods」と表示"></div>
+        <p>時刻になると、音はイヤホンだけでゆっくり大きくなります。1回押すと音が止まり、すばやく2回押すとスヌーズ。</p>
+      </li>
+      <li>
+        <div class="phone"><img src="../assets/screen-backup-ja.webp" width="620" height="1187" loading="lazy" alt="バックアップの選択肢。バイブ+フラッシュのみ、まず静かに次にスピーカー、すぐにスピーカー"></div>
+        <p>イヤホンが使えないときは、選んだバックアップに切り替わります。</p>
+      </li>
+    </ol>
+    <p class="backup">イヤホンが外れたら選んだバックアップに切り替わります：バイブ+フラッシュのみ、まず静かに次にスピーカー、またはすぐにスピーカー。</p>
+  </section>
+
+  <section class="why">
+    <img src="../assets/scene-sofa.webp" width="900" height="1200" loading="lazy" alt="">
+    <div>
+      <h2>標準のアラームとの違い</h2>
+      <p>iPhoneの時計アプリのアラームは、イヤホンをつないでいてもスピーカーからも鳴ります。WakeMioは音をイヤホンだけにとどめ、本当にそうだったかを後から確認できます。起床の記録に各アラームが残ります。</p>
+      <h2>プライバシー</h2>
+      <p>アカウント不要、広告なし、データ収集なし。アラームと起床の記録はiPhoneの中だけに保存されます。</p>
+      <p class="get"><a class="store" href="https://apps.apple.com/app/id6826152578">App Storeでダウンロード</a></p>
+    </div>
+  </section>
+
+  <section class="guides">
+    <h2>ガイド</h2>
+    <ul>
+      <li><a href="airpods-only-alarm.html">iPhoneのアラームをAirPodsだけで鳴らす方法</a></li>
+      <li><a href="wake-up-without-waking-partner.html">隣で寝ている人を起こさずに起きる方法</a></li>
+      <li><a href="nap-on-train-without-missing-stop.html">電車で寝過ごさずに仮眠する方法</a></li>
+    </ul>
+  </section>
 </main>
+<script type="module" src="../assets/home.js"></script>
 </body>
 </html>

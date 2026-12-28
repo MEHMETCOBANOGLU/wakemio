@@ -22,37 +22,36 @@
   <meta property="og:title" content="WakeMio — 支援">
   <meta property="og:description" content="iPhone 耳機鬧鐘 WakeMio 的支援：鬧鐘沒有從耳機響起、關閉、稍後提醒與備援說明。">
   <meta property="og:image" content="https://mehmetcobanoglu.github.io/wakemio/icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="../assets/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=2">
   <script src="../lang.js" defer></script>
 </head>
 <body>
-<main>
-  <div class="topbar">
-    <nav class="pages" aria-label="WakeMio">
-      <a href="./">首頁</a>
-      <a href="privacy.html">隱私權</a>
-      <a href="support.html" aria-current="page">支援</a>
-    </nav>
-    <nav class="langs" aria-label="Language">
-      <a href="../support.html" lang="en" hreflang="en">English</a>
-      <a href="../tr/support.html" lang="tr" hreflang="tr">Türkçe</a>
-      <a href="../ja/support.html" lang="ja" hreflang="ja">日本語</a>
-      <a href="../ko/support.html" lang="ko" hreflang="ko">한국어</a>
-      <a href="../zh-hant/support.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="true">繁體中文</a>
-    </nav>
-  </div>
+<div class="topbar">
+  <a class="brand" href="./" aria-hidden="true" tabindex="-1"><img src="../icon.png" alt="" width="36" height="36"></a>
+  <nav class="pages" aria-label="WakeMio">
+    <a href="./">首頁</a>
+    <a href="privacy.html">隱私權</a>
+    <a href="support.html" aria-current="page">支援</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <a href="../support.html" lang="en" hreflang="en">English</a>
+    <a href="../tr/support.html" lang="tr" hreflang="tr">Türkçe</a>
+    <a href="../ja/support.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="../ko/support.html" lang="ko" hreflang="ko">한국어</a>
+    <a href="../zh-hant/support.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="true">繁體中文</a>
+  </nav>
+</div>
 
-  <header>
-    <img src="../icon.png" alt="WakeMio">
-    <h1>支援</h1>
-  </header>
+<main>
+  <h1>支援</h1>
 
   <p>遇到問題或有建議嗎？歡迎寫信給我們：<a href="mailto:mehmett_ceng@hotmail.com">mehmett_ceng@hotmail.com</a></p>
 
   <h2>常見問題</h2>
   <p><strong>鬧鐘沒有從耳機響起。</strong>睡前請確認耳機已連線、媒體音量已開啟；主畫面的「睡前檢查」會顯示這兩項。</p>
   <p><strong>關閉 App 後鬧鐘還會響嗎？</strong>會。但若要從耳機響起，需要依照 App 內的指南設定一個捷徑自動化。沒有設定時，鬧鐘會改用通知音效和系統鬧鐘作為備援。</p>
-  <p><strong>要怎麼關掉鬧鐘？</strong>按一下 AirPods 關閉，按兩下稍後提醒。取下耳機時，會改用你選擇的備援。</p>
+  <p><strong>要怎麼關掉鬧鐘？</strong>按一下 AirPods 停止聲音，快速按兩下稍後提醒。從 1.3 版開始，為了防止睡夢中誤按，鬧鐘會在一分鐘後再響一次；醒來後再按一下就會完全關閉。取下耳機時，會改用你選擇的備援。</p>
   <p><strong>耳機掉了會怎樣？</strong>你可以在鬧鐘設定中選擇三種備援之一：僅震動 + 閃光（枕邊人不會被吵醒）、先安靜再用喇叭（先震動；若你沒關掉，會慢慢改用喇叭），或立即用喇叭（叫醒你的把握最高）。</p>
   <p><strong>可以用來小睡嗎？</strong> 可以。主畫面的小睡計時器點一下，就會在 10 到 90 分鐘後只在耳機裡叫醒你。小睡期間請讓 WakeMio 在背景保持開啟：只要鎖定 iPhone，不要把 App 滑掉關閉。</p>
   <p><strong>怎麼知道鬧鐘只在耳機裡響？</strong> 主畫面的起床紀錄會顯示每次鬧鐘是只在耳機裡響、改用了備援，還是在 App 關閉時響起。紀錄只存在你的 iPhone 裡。</p>

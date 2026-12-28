@@ -22,38 +22,38 @@
   <meta property="og:title" content="WakeMio — Gizlilik Politikası">
   <meta property="og:description" content="WakeMio gizlilik politikası: hesap yok, analiz aracı yok, kişisel veri toplanmaz. Alarmların iPhone&#x27;unda kalır.">
   <meta property="og:image" content="https://mehmetcobanoglu.github.io/wakemio/icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="../assets/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=2">
   <script src="../lang.js" defer></script>
 </head>
 <body>
-<main>
-  <div class="topbar">
-    <nav class="pages" aria-label="WakeMio">
-      <a href="./">Ana sayfa</a>
-      <a href="privacy.html" aria-current="page">Gizlilik</a>
-      <a href="support.html">Destek</a>
-    </nav>
-    <nav class="langs" aria-label="Language">
-      <a href="../privacy.html" lang="en" hreflang="en">English</a>
-      <a href="../tr/privacy.html" lang="tr" hreflang="tr" aria-current="true">Türkçe</a>
-      <a href="../ja/privacy.html" lang="ja" hreflang="ja">日本語</a>
-      <a href="../ko/privacy.html" lang="ko" hreflang="ko">한국어</a>
-      <a href="../zh-hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-    </nav>
-  </div>
+<div class="topbar">
+  <a class="brand" href="./" aria-hidden="true" tabindex="-1"><img src="../icon.png" alt="" width="36" height="36"></a>
+  <nav class="pages" aria-label="WakeMio">
+    <a href="./">Ana sayfa</a>
+    <a href="privacy.html" aria-current="page">Gizlilik</a>
+    <a href="support.html">Destek</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <a href="../privacy.html" lang="en" hreflang="en">English</a>
+    <a href="../tr/privacy.html" lang="tr" hreflang="tr" aria-current="true">Türkçe</a>
+    <a href="../ja/privacy.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="../ko/privacy.html" lang="ko" hreflang="ko">한국어</a>
+    <a href="../zh-hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  </nav>
+</div>
 
-  <header>
-    <img src="../icon.png" alt="WakeMio">
-    <h1>Gizlilik Politikası</h1>
-  </header>
+<main>
+  <h1>Gizlilik Politikası</h1>
 
   <p>WakeMio hiçbir kişisel veri toplamaz, saklamaz ya da paylaşmaz. Hesap oluşturmanız gerekmez.</p>
 
   <h2>Cihazınızda kalan bilgiler</h2>
   <p>Alarmlarınız ve ayarlarınız yalnızca cihazınızda saklanır ve uygulamayı sildiğinizde silinir. Uygulama internete bağlanmaz; analiz, reklam ya da izleme aracı kullanmaz.</p>
+  <p>Uygulama, kaç alarmın kulaklıktan çaldığı gibi birkaç sayacı cihazınızda tutar. Bize yazarsanız bunları kısa bir rapor olarak eklemeyi seçebilirsiniz. Raporun tamamını önce siz görürsünüz; telefonunuzdan yalnızca e-postayı kendiniz gönderirseniz çıkar.</p>
 
   <h2>İzinler</h2>
-  <p>Uygulama yalnızca gerekli izinleri ister: bildirimler, sistem alarmları (AlarmKit), Canlı Etkinlikler ve sallayarak uyandırma görevi için hareket. Bu izinler cihaz dışına hiçbir veri göndermez.</p>
+  <p>Uygulama yalnızca gerekli izinleri ister: bildirimler, sistem alarmları (AlarmKit), Canlı Etkinlikler, sallayarak uyandırma görevi ve telefon oynayınca çalan şekerleme için hareket, durağınıza yaklaşınca çalan şekerleme için konum. Konum yalnızca böyle bir şekerleme sürerken ya da bir durak kaydederken kullanılır. Duraklarınız cihazınızda kalır. Bu izinler cihaz dışına hiçbir veri göndermez.</p>
 
   <h2>Çocuklar</h2>
   <p>WakeMio hiçbir yaş grubundan veri toplamadığı için çocuklara ait veri de toplamaz.</p>
@@ -61,7 +61,7 @@
   <h2>İletişim</h2>
   <p>Sorularınız için: <a href="mailto:mehmett_ceng@hotmail.com">mehmett_ceng@hotmail.com</a></p>
 
-  <p class="muted">Son güncelleme: 27 Aralık 2026</p>
+  <p class="muted">Son güncelleme: 28 Aralık 2026</p>
 </main>
 </body>
 </html>

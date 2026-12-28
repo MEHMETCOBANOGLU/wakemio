@@ -54,58 +54,89 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="assets/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=2">
   <script src="lang.js" defer></script>
 </head>
-<body>
+<body class="home">
+<div class="topbar">
+  <a class="brand" href="./" aria-hidden="true" tabindex="-1"><img src="icon.png" alt="" width="36" height="36"></a>
+  <nav class="pages" aria-label="WakeMio">
+    <a href="./" aria-current="page">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html">Support</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <a href="./" lang="en" hreflang="en" aria-current="true">English</a>
+    <a href="tr/" lang="tr" hreflang="tr">Türkçe</a>
+    <a href="ja/" lang="ja" hreflang="ja">日本語</a>
+    <a href="ko/" lang="ko" hreflang="ko">한국어</a>
+    <a href="zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  </nav>
+</div>
+
 <main>
-  <div class="topbar">
-    <nav class="pages" aria-label="WakeMio">
-      <a href="./" aria-current="page">Home</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="support.html">Support</a>
-    </nav>
-    <nav class="langs" aria-label="Language">
-      <a href="./" lang="en" hreflang="en" aria-current="true">English</a>
-      <a href="tr/" lang="tr" hreflang="tr">Türkçe</a>
-      <a href="ja/" lang="ja" hreflang="ja">日本語</a>
-      <a href="ko/" lang="ko" hreflang="ko">한국어</a>
-      <a href="zh-hant/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-    </nav>
-  </div>
-
-  <header>
-    <img src="icon.png" alt="WakeMio" width="56" height="56">
-    <h1>WakeMio: the iPhone alarm that plays only in your headphones</h1>
+  <header class="hero">
+    <div class="room" id="room">
+      <img id="room-still" src="assets/room-still.webp" width="1400" height="1225" fetchpriority="high" alt="A bedroom at night: she wakes up with headphones on while her partner keeps sleeping">
+    </div>
+    <canvas id="room-canvas" aria-hidden="true"></canvas>
+    <div class="hero-text">
+      <h1>WakeMio: the iPhone alarm that plays <em>only in your headphones</em></h1>
+      <p><strong>An alarm that plays only in your headphones.</strong> Wake up without waking the person next to you, or nap on the train without missing your stop.</p>
+      <p><a class="store" href="https://apps.apple.com/app/id6826152578">Download on the App Store</a></p>
+    </div>
   </header>
-  <p>
-    <a class="store" href="https://apps.apple.com/app/id6826152578">Download on the App Store</a>
-  </p>
 
-  <p><strong>An alarm that plays only in your headphones.</strong> Wake up without waking the person next to you, or nap on the train without missing your stop. If your headphones fall out, the backup you chose takes over: vibration and flash only, quiet first then speaker, or speaker right away.</p>
-  <h2>Where it helps</h2>
-  <ul>
-    <li>Next to a sleeping partner, baby or roommate: you get up, they keep sleeping.</li>
-    <li>On the train or bus: a nap timer wakes you before your stop.</li>
-    <li>At the office or in the library: a 20-minute nap nobody else hears.</li>
-    <li>In shared rooms: dorms, hostels and capsule hotels.</li>
-  </ul>
-  <h2>How it works</h2>
-  <ol>
-    <li>Put your headphones in and set an alarm or a nap timer (10 to 90 minutes).</li>
-    <li>At alarm time the sound rises gently, only in your headphones. Press once to stop, twice to snooze.</li>
-    <li>If the headphones are gone, WakeMio switches to the backup you picked.</li>
-  </ol>
-  <h2>Why not the built-in alarm?</h2>
-  <p>The iPhone's Clock alarm always plays from the speaker too, even with headphones connected. WakeMio keeps the sound in your headphones and shows you afterwards whether it stayed there: the wake history lists every alarm.</p>
-  <h2>Private by design</h2>
-  <p>No account, no ads, no data collected. Your alarms and wake history stay on your iPhone.</p>
-  <h2>Guides</h2>
-  <ul>
-    <li><a href="airpods-only-alarm.html">How to make an iPhone alarm play only in your AirPods</a></li>
-    <li><a href="wake-up-without-waking-partner.html">How to wake up without waking your partner</a></li>
-    <li><a href="nap-on-train-without-missing-stop.html">How to nap on the train without missing your stop</a></li>
-  </ul>
+  <section class="places">
+    <h2>Where it helps</h2>
+    <ul>
+      <li><img src="assets/scene-bed.webp" width="900" height="1200" loading="lazy" alt=""><p>Next to a sleeping partner, baby or roommate: you get up, they keep sleeping.</p></li>
+      <li><img src="assets/scene-tram.webp" width="900" height="1200" loading="lazy" alt=""><p>On the train or bus: a nap timer wakes you before your stop.</p></li>
+      <li><img src="assets/scene-library.webp" width="900" height="1200" loading="lazy" alt=""><p>At the office or in the library: a 20-minute nap nobody else hears.</p></li>
+      <li><img src="assets/scene-capsule.webp" width="900" height="1200" loading="lazy" alt=""><p>In shared rooms: dorms, hostels and capsule hotels.</p></li>
+    </ul>
+  </section>
+
+  <section class="how">
+    <h2>How it works</h2>
+    <ol>
+      <li>
+        <div class="phone"><img src="assets/screen-home-en.webp" width="620" height="1187" loading="lazy" alt="WakeMio home screen: AirPods connected, next alarm at 6:30 AM"></div>
+        <p>Put your headphones in and set an alarm or a nap timer (10 to 90 minutes).</p>
+      </li>
+      <li>
+        <div class="phone"><img src="assets/screen-ringing-en.webp" width="620" height="1187" loading="lazy" alt="Alarm ringing at 6:30, labelled Ringing quietly, AirPods"></div>
+        <p>At alarm time the sound rises gently, only in your headphones. Press once to silence it, twice quickly to snooze.</p>
+      </li>
+      <li>
+        <div class="phone"><img src="assets/screen-backup-en.webp" width="620" height="1187" loading="lazy" alt="Backup options: vibration and flash only; silent first, then speaker; speaker right away"></div>
+        <p>If the headphones are gone, WakeMio switches to the backup you picked.</p>
+      </li>
+    </ol>
+    <p class="backup">If your headphones fall out, the backup you chose takes over: vibration and flash only, quiet first then speaker, or speaker right away.</p>
+  </section>
+
+  <section class="why">
+    <img src="assets/scene-sofa.webp" width="900" height="1200" loading="lazy" alt="">
+    <div>
+      <h2>Why not the built-in alarm?</h2>
+      <p>The iPhone's Clock alarm always plays from the speaker too, even with headphones connected. WakeMio keeps the sound in your headphones and shows you afterwards whether it stayed there: the wake history lists every alarm.</p>
+      <h2>Private by design</h2>
+      <p>No account, no ads, no data collected. Your alarms and wake history stay on your iPhone.</p>
+      <p class="get"><a class="store" href="https://apps.apple.com/app/id6826152578">Download on the App Store</a></p>
+    </div>
+  </section>
+
+  <section class="guides">
+    <h2>Guides</h2>
+    <ul>
+      <li><a href="airpods-only-alarm.html">How to make an iPhone alarm play only in your AirPods</a></li>
+      <li><a href="wake-up-without-waking-partner.html">How to wake up without waking your partner</a></li>
+      <li><a href="nap-on-train-without-missing-stop.html">How to nap on the train without missing your stop</a></li>
+    </ul>
+  </section>
 </main>
+<script type="module" src="assets/home.js"></script>
 </body>
 </html>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>如何讓 iPhone 鬧鐘只在 AirPods 裡響 | WakeMio</title>
+  <meta name="description" content="就算連接了 AirPods，iPhone 時鐘的鬧鐘還是會從喇叭發出聲音。這裡整理三種只讓耳機響的方法，以及各自的限制。">
+  <link rel="canonical" href="https://mehmetcobanoglu.github.io/wakemio/zh-hant/airpods-only-alarm.html">
+  <link rel="alternate" hreflang="en" href="https://mehmetcobanoglu.github.io/wakemio/airpods-only-alarm.html">
+  <link rel="alternate" hreflang="tr" href="https://mehmetcobanoglu.github.io/wakemio/tr/sadece-airpods-alarm.html">
+  <link rel="alternate" hreflang="ja" href="https://mehmetcobanoglu.github.io/wakemio/ja/airpods-only-alarm.html">
+  <link rel="alternate" hreflang="ko" href="https://mehmetcobanoglu.github.io/wakemio/ko/airpods-only-alarm.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://mehmetcobanoglu.github.io/wakemio/zh-hant/airpods-only-alarm.html">
+  <link rel="alternate" hreflang="x-default" href="https://mehmetcobanoglu.github.io/wakemio/airpods-only-alarm.html">
+  <link rel="icon" type="image/png" href="../icon.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <meta name="theme-color" content="#081430">
+  <meta name="apple-itunes-app" content="app-id=6826152578">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="WakeMio">
+  <meta property="og:url" content="https://mehmetcobanoglu.github.io/wakemio/zh-hant/airpods-only-alarm.html">
+  <meta property="og:title" content="如何讓 iPhone 鬧鐘只在 AirPods 裡響 | WakeMio">
+  <meta property="og:description" content="就算連接了 AirPods，iPhone 時鐘的鬧鐘還是會從喇叭發出聲音。這裡整理三種只讓耳機響的方法，以及各自的限制。">
+  <meta property="og:image" content="https://mehmetcobanoglu.github.io/wakemio/icon.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "如何讓 iPhone 鬧鐘只在 AirPods 裡響",
+  "description": "就算連接了 AirPods，iPhone 時鐘的鬧鐘還是會從喇叭發出聲音。這裡整理三種只讓耳機響的方法，以及各自的限制。",
+  "inLanguage": "zh-Hant",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "mainEntityOfPage": "https://mehmetcobanoglu.github.io/wakemio/zh-hant/airpods-only-alarm.html",
+  "image": "https://mehmetcobanoglu.github.io/wakemio/icon.png",
+  "author": {
+    "@type": "Organization",
+    "name": "WakeMio",
+    "url": "https://mehmetcobanoglu.github.io/wakemio/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "WakeMio",
+    "url": "https://mehmetcobanoglu.github.io/wakemio/"
+  }
+}
+  </script>
+  <link rel="preload" href="../assets/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=2">
+  <script src="../lang.js" defer></script>
+</head>
+<body>
+<div class="topbar">
+  <a class="brand" href="./" aria-hidden="true" tabindex="-1"><img src="../icon.png" alt="" width="36" height="36"></a>
+  <nav class="pages" aria-label="WakeMio">
+    <a href="./">首頁</a>
+    <a href="privacy.html">隱私權</a>
+    <a href="support.html">支援</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <a href="../airpods-only-alarm.html" lang="en" hreflang="en">English</a>
+    <a href="../tr/sadece-airpods-alarm.html" lang="tr" hreflang="tr">Türkçe</a>
+    <a href="../ja/airpods-only-alarm.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="../ko/airpods-only-alarm.html" lang="ko" hreflang="ko">한국어</a>
+    <a href="../zh-hant/airpods-only-alarm.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="true">繁體中文</a>
+  </nav>
+</div>
+
+<main>
+  <h1>如何讓 iPhone 鬧鐘只在 AirPods 裡響</h1>
+  <img class="scene sofa" src="../assets/scene-sofa.webp" width="900" height="1200" alt="">
+  <p><strong>先說結論：內建的「時鐘」App 做不到。</strong>即使連接了耳機，鬧鐘也會同時從 iPhone 喇叭響起。想只在 AirPods 裡聽到，需要另外的鬧鐘 App 或「捷徑」自動化。Apple Watch 則可以不出聲，用輕點手腕的方式叫醒你。</p>
+
+  <h2>為什麼會從喇叭響？</h2>
+  <p>這不是故障，而是刻意的設計。<a href="https://support.apple.com/zh-tw/guide/iphone/iph2909d3a74/ios">Apple 的 iPhone 使用手冊</a>說明，連接耳機時，鬧鐘會同時從內建喇叭和耳機播放。開啟靜音模式或勿擾模式也一樣會響。這樣不容易睡過頭，但也會吵醒旁邊的人。</p>
+
+  <h2>方法一：耳機專用的鬧鐘 App</h2>
+  <p><a href="./">WakeMio</a> 是我們為此製作的免費 App。不論有線或藍牙，鬧鐘聲只會出現在耳機裡。你也可以選擇耳機掉了或沒電時要怎麼做：僅震動、先安靜再用喇叭，或直接用喇叭。</p>
+  <ol>
+    <li>連接 AirPods，把媒體音量調到聽得見的大小。</li>
+    <li>在 WakeMio 設定鬧鐘並選擇備援。</li>
+    <li>趁醒著時播放一次測試鬧鐘。</li>
+    <li>鎖定 iPhone，但不要往上滑關閉 App。如果你習慣關閉 App，請依照 App 內的說明設定「捷徑」自動化。</li>
+  </ol>
+  <p>如果使用其他 App，請先確認兩件事：耳機斷線時會怎樣，以及關閉 App 後還會不會響。</p>
+
+  <h2>方法二：「捷徑」自動化</h2>
+  <p>在 Apple 的「捷徑」App 中，可以建立在固定時間播放歌曲的自動化。歌曲會從當時的音訊輸出播放，所以連著 AirPods 時就會在 AirPods 裡響。它沒有稍後提醒，也沒有備援；如果 AirPods 已斷線，歌曲可能會從喇叭播放。</p>
+
+  <h2>方法三：Apple Watch 靜音鬧鐘</h2>
+  <p>如果你戴著 Apple Watch 睡覺，就不需要耳機。依照 <a href="https://support.apple.com/zh-tw/guide/watch/apd27ce65478/watchos">Apple 的說明</a>，在手錶上設定鬧鐘並開啟靜音模式，它會不出聲地輕點你的手腕。</p>
+
+  <h2>正式使用之前</h2>
+  <ul>
+    <li>睡前先把 AirPods 充好電。</li>
+    <li>白天先試一次鬧鐘。</li>
+    <li>要趕飛機或考試時，請選擇會用到喇叭的備援。只在耳朵裡響的鬧鐘，耳機一掉就可能聽不到。</li>
+  </ul>
+
+  <p>
+    <a class="store" href="https://apps.apple.com/app/id6826152578">在 App Store 下載</a>
+  </p>
+
+  <h2>使用指南</h2>
+  <ul>
+    <li><a href="wake-up-without-waking-partner.html">如何起床又不吵醒枕邊人</a></li>
+    <li><a href="nap-on-train-without-missing-stop.html">搭車小睡如何不坐過站</a></li>
+  </ul>
+</main>
+</body>
+</html>

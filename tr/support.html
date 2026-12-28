@@ -22,37 +22,36 @@
   <meta property="og:title" content="WakeMio — Destek">
   <meta property="og:description" content="WakeMio kulaklık alarmı için yardım: alarm kulaklıktan çalmadıysa ne yapmalı, alarmı kapatma, erteleme ve yedek seçenekleri.">
   <meta property="og:image" content="https://mehmetcobanoglu.github.io/wakemio/icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="../assets/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=2">
   <script src="../lang.js" defer></script>
 </head>
 <body>
-<main>
-  <div class="topbar">
-    <nav class="pages" aria-label="WakeMio">
-      <a href="./">Ana sayfa</a>
-      <a href="privacy.html">Gizlilik</a>
-      <a href="support.html" aria-current="page">Destek</a>
-    </nav>
-    <nav class="langs" aria-label="Language">
-      <a href="../support.html" lang="en" hreflang="en">English</a>
-      <a href="../tr/support.html" lang="tr" hreflang="tr" aria-current="true">Türkçe</a>
-      <a href="../ja/support.html" lang="ja" hreflang="ja">日本語</a>
-      <a href="../ko/support.html" lang="ko" hreflang="ko">한국어</a>
-      <a href="../zh-hant/support.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-    </nav>
-  </div>
+<div class="topbar">
+  <a class="brand" href="./" aria-hidden="true" tabindex="-1"><img src="../icon.png" alt="" width="36" height="36"></a>
+  <nav class="pages" aria-label="WakeMio">
+    <a href="./">Ana sayfa</a>
+    <a href="privacy.html">Gizlilik</a>
+    <a href="support.html" aria-current="page">Destek</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <a href="../support.html" lang="en" hreflang="en">English</a>
+    <a href="../tr/support.html" lang="tr" hreflang="tr" aria-current="true">Türkçe</a>
+    <a href="../ja/support.html" lang="ja" hreflang="ja">日本語</a>
+    <a href="../ko/support.html" lang="ko" hreflang="ko">한국어</a>
+    <a href="../zh-hant/support.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  </nav>
+</div>
 
-  <header>
-    <img src="../icon.png" alt="WakeMio">
-    <h1>Destek</h1>
-  </header>
+<main>
+  <h1>Destek</h1>
 
   <p>Bir sorun mu var ya da önerin mi? Bize yaz: <a href="mailto:mehmett_ceng@hotmail.com">mehmett_ceng@hotmail.com</a></p>
 
   <h2>Sık sorulanlar</h2>
   <p><strong>Alarm kulaklıktan çalmadı.</strong> Uyumadan önce kulaklığın bağlı olduğundan ve medya sesinin açık olduğundan emin ol; ana ekrandaki "Uyumadan önce" listesi bunları gösterir.</p>
   <p><strong>Uygulamayı kapattım, alarm çalar mı?</strong> Evet, ama kulaklıktan çalması için uygulamadaki rehberle bir Kısayollar otomasyonu kurmalısın. Otomasyon yoksa alarm yedek olarak bildirim sesi ve sistem alarmıyla çalar.</p>
-  <p><strong>Alarmı nasıl kapatırım?</strong> AirPods'a bir kez bas: kapanır. İki kez bas: ertelenir. Kulaklığı çıkarırsan seçtiğin yedek devreye girer.</p>
+  <p><strong>Alarmı nasıl kapatırım?</strong> AirPods'a bir kez bas: susar. Hızlıca iki kez bas: ertelenir. 1.3 sürümünden itibaren, uykuda yanlışlıkla basılmış olabilir diye alarm bir dakika sonra yeniden çalar; uyandıysan bir kez daha bas, tamamen kapanır. Kulaklığı çıkarırsan seçtiğin yedek devreye girer.</p>
   <p><strong>Kulaklık düşerse ne olur?</strong> Alarmın ayarlarında üç yedekten birini seçersin: sadece titreşim ve flaş (yanındaki uyanmaz), önce sessiz sonra hoparlör (önce titreşir, kapatmazsan yavaşça hoparlöre çıkar) ya da hemen hoparlör (uyanma garantisi en yüksek).</p>
   <p><strong>Kısa bir şekerleme için kullanabilir miyim?</strong> Evet. Ana ekrandaki şekerleme sayacı tek dokunuşla 10-90 dakika sonra, sadece kulaklığından uyandırır. Şekerleme boyunca WakeMio arka planda açık kalsın: telefonu kilitlemen yeterli, uygulamayı kaydırıp kapatma.</p>
   <p><strong>Kulaklıkta kaldığını nasıl anlarım?</strong> Ana ekrandaki uyanış geçmişi, her alarmın yalnızca kulaklıktan mı çaldığını, yedeğe mi geçtiğini ya da uygulama kapalıyken mi çaldığını gösterir. Geçmiş yalnızca iPhone'unda saklanır.</p>

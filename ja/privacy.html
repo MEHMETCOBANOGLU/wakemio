@@ -22,38 +22,38 @@
   <meta property="og:title" content="WakeMio — プライバシーポリシー">
   <meta property="og:description" content="WakeMioのプライバシーポリシー。アカウント不要、分析ツールなし、個人データの収集なし。アラームはiPhoneの中だけに保存されます。">
   <meta property="og:image" content="https://mehmetcobanoglu.github.io/wakemio/icon.png">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="preload" href="../assets/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=2">
   <script src="../lang.js" defer></script>
 </head>
 <body>
-<main>
-  <div class="topbar">
-    <nav class="pages" aria-label="WakeMio">
-      <a href="./">ホーム</a>
-      <a href="privacy.html" aria-current="page">プライバシー</a>
-      <a href="support.html">サポート</a>
-    </nav>
-    <nav class="langs" aria-label="Language">
-      <a href="../privacy.html" lang="en" hreflang="en">English</a>
-      <a href="../tr/privacy.html" lang="tr" hreflang="tr">Türkçe</a>
-      <a href="../ja/privacy.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
-      <a href="../ko/privacy.html" lang="ko" hreflang="ko">한국어</a>
-      <a href="../zh-hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
-    </nav>
-  </div>
+<div class="topbar">
+  <a class="brand" href="./" aria-hidden="true" tabindex="-1"><img src="../icon.png" alt="" width="36" height="36"></a>
+  <nav class="pages" aria-label="WakeMio">
+    <a href="./">ホーム</a>
+    <a href="privacy.html" aria-current="page">プライバシー</a>
+    <a href="support.html">サポート</a>
+  </nav>
+  <nav class="langs" aria-label="Language">
+    <a href="../privacy.html" lang="en" hreflang="en">English</a>
+    <a href="../tr/privacy.html" lang="tr" hreflang="tr">Türkçe</a>
+    <a href="../ja/privacy.html" lang="ja" hreflang="ja" aria-current="true">日本語</a>
+    <a href="../ko/privacy.html" lang="ko" hreflang="ko">한국어</a>
+    <a href="../zh-hant/privacy.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+  </nav>
+</div>
 
-  <header>
-    <img src="../icon.png" alt="WakeMio">
-    <h1>プライバシーポリシー</h1>
-  </header>
+<main>
+  <h1>プライバシーポリシー</h1>
 
   <p>WakeMioは個人データを収集、保存、共有しません。アカウントを作成する必要もありません。</p>
 
   <h2>デバイス上のデータ</h2>
   <p>アラームと設定はお使いのデバイスにのみ保存され、アプリを削除すると消去されます。アプリはインターネットに接続せず、分析ツール、広告ツール、トラッキングツールも使用しません。</p>
+  <p>アプリは、イヤホンで鳴ったアラームの回数など、いくつかの記録をデバイス内に保存します。お問い合わせの際に、これを短いレポートとして添付するかどうかを選べます。内容は事前にすべて確認でき、ご自身でメールを送信したときにだけデバイスの外に送られます。</p>
 
   <h2>許可</h2>
-  <p>アプリが求める許可は、通知、システムアラーム(AlarmKit)、ライブアクティビティ、および振って止める課題のためのモーションのみです。これらの許可によってデータがデバイスの外に送信されることはありません。</p>
+  <p>アプリが求める許可は、通知、システムアラーム(AlarmKit)、ライブアクティビティ、振って止める課題とiPhoneが動くと鳴る仮眠のためのモーション、降りる駅の近くで鳴る仮眠のための位置情報のみです。位置情報は、その仮眠の実行中と駅・停留所の保存時にのみ使用します。保存した駅・停留所はデバイス内に残ります。これらの許可によってデータがデバイスの外に送信されることはありません。</p>
 
   <h2>お子様について</h2>
   <p>WakeMioはどなたからもデータを収集しないため、お子様のデータも収集しません。</p>
@@ -61,7 +61,7 @@
   <h2>お問い合わせ</h2>
   <p>ご質問: <a href="mailto:mehmett_ceng@hotmail.com">mehmett_ceng@hotmail.com</a></p>
 
-  <p class="muted">最終更新日: 2026年12月27日</p>
+  <p class="muted">最終更新日: 2026年12月28日</p>
 </main>
 </body>
 </html>
