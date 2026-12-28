@@ -24,27 +24,21 @@ a { color: #6CCBFF; }
 .store:focus-visible { outline: 2px solid #EFF5FF; outline-offset: 2px; }
 hr { border: 0; border-top: 1px solid rgba(120, 190, 255, 0.25); margin: 40px 0; }
 
-/* Navbar: sayfa linkleri solda, dil seçici sağda */
+/* Navbar: sayfa linkleri solda, dil linkleri sağda */
 .topbar {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 12px; margin-bottom: 32px; padding-bottom: 16px;
   border-bottom: 1px solid rgba(120, 190, 255, 0.25);
   font-size: 14px;
 }
-.topbar .pages { display: flex; flex-wrap: wrap; gap: 16px; }
-.lang-picker { display: flex; align-items: center; gap: 6px; color: #8FA6CC; }
-.lang-picker select {
-  font: inherit; color: #EFF5FF;
+.topbar .pages, .topbar .langs { display: flex; flex-wrap: wrap; gap: 16px; }
+.topbar .langs { gap: 12px; }
+.topbar a[aria-current] { color: #EFF5FF; text-decoration: none; }
+a:focus-visible { outline: 2px solid #6CCBFF; outline-offset: 2px; }
+
+/* Tarayıcı dili farklıysa çıkan öneri (lang.js) */
+.lang-hint {
+  margin: 0 0 24px; padding: 10px 14px; font-size: 14px;
   background: rgba(18, 40, 90, 0.8);
   border: 1px solid rgba(120, 190, 255, 0.33); border-radius: 8px;
-  padding: 6px 10px; min-height: 36px; cursor: pointer;
 }
-.lang-picker select:focus-visible { outline: 2px solid #6CCBFF; outline-offset: 2px; }
-
-/* Dile göre içerik: yalnızca seçili dil görünür (JS yoksa İngilizce) */
-[data-l] { display: none; }
-html[data-lang="en"] [data-l="en"],
-html[data-lang="tr"] [data-l="tr"],
-html[data-lang="ja"] [data-l="ja"],
-html[data-lang="ko"] [data-l="ko"],
-html[data-lang="zh-Hant"] [data-l="zh-Hant"] { display: revert; }

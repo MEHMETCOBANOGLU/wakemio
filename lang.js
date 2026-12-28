@@ -1,58 +1,39 @@
-// Dil seçimi: ?lang= > kayıtlı seçim > tarayıcı dili > İngilizce.
-// Site beş dilde; uygulamanın diğer dilleri (fr, de, it, es, pt-BR, zh-Hans) burada İngilizce açılır.
+// Her dilin kendi adresi var (/, /tr/, /ja/, /ko/, /zh-hant/).
+// 1) Eski ?lang=tr bağlantılarını yeni adrese taşır.
+// 2) İngilizce sayfada, tarayıcı dili sitedeki başka bir dilse o sayfayı önerir (otomatik yönlendirmez).
 (function () {
-  var LANGS = ['en', 'tr', 'ja', 'ko', 'zh-Hant'];
-  var root = document.documentElement;
+  var HINT = {
+    'tr': 'Bu sayfayı Türkçe oku',
+    'ja': 'このページを日本語で読む',
+    'ko': '이 페이지를 한국어로 보기',
+    'zh-Hant': '以繁體中文閱讀此頁'
+  };
+  var here = document.documentElement.lang;
 
-  function pick() {
-    var q = new URLSearchParams(location.search).get('lang');
-    if (q && LANGS.indexOf(q) >= 0) return q;
-    try {
-      var saved = localStorage.getItem('qw-lang');
-      if (saved && LANGS.indexOf(saved) >= 0) return saved;
-    } catch (e) {}
-    var prefs = navigator.languages || [navigator.language || 'en'];
-    for (var i = 0; i < prefs.length; i++) {
-      var l = prefs[i].toLowerCase();
-      if (l.indexOf('zh') === 0) {
-        if (l.indexOf('hant') >= 0 || /-(tw|hk|mo)$/.test(l)) return 'zh-Hant';
-        continue;
-      }
-      var base = l.split('-')[0];
-      if (LANGS.indexOf(base) >= 0) return base;
-    }
-    return 'en';
+  // Hedef, sayfadaki hreflang etiketinden okunur; bu dilde sayfa yoksa null.
+  function target(l) {
+    var link = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+    return link ? new URL(link.href).pathname : null;
   }
 
-  function setRoot(l) {
-    root.lang = l;
-    root.setAttribute('data-lang', l);
+  var asked = new URLSearchParams(location.search).get('lang');
+  if (asked && asked !== here && (asked === 'en' || HINT.hasOwnProperty(asked)) && target(asked)) {
+    location.replace(target(asked));
+    return;
   }
+  if (here !== 'en' || asked === 'en') return;
 
-  function apply(l) {
-    setRoot(l);
-    var title = document.body.getAttribute('data-title-' + l.toLowerCase());
-    if (title) document.title = title;
-    var sel = document.getElementById('lang');
-    if (sel) sel.value = l;
-    var links = document.querySelectorAll('a[data-page]');
-    for (var i = 0; i < links.length; i++) {
-      links[i].href = links[i].getAttribute('data-page') + '?lang=' + l;
-    }
-  }
+  var first = (navigator.language || 'en').toLowerCase();
+  var want = first.split('-')[0];
+  if (want === 'zh') want = /hant|-(tw|hk|mo)$/.test(first) ? 'zh-Hant' : 'en';
+  if (!HINT.hasOwnProperty(want) || !target(want)) return;
 
-  var current = pick();
-  setRoot(current);
-
-  document.addEventListener('DOMContentLoaded', function () {
-    apply(current);
-    var sel = document.getElementById('lang');
-    if (!sel) return;
-    sel.addEventListener('change', function () {
-      current = sel.value;
-      try { localStorage.setItem('qw-lang', current); } catch (e) {}
-      apply(current);
-      history.replaceState(null, '', '?lang=' + current);
-    });
-  });
+  var p = document.createElement('p');
+  p.className = 'lang-hint';
+  p.lang = want;
+  var a = document.createElement('a');
+  a.href = target(want);
+  a.textContent = HINT[want];
+  p.appendChild(a);
+  document.querySelector('.topbar').insertAdjacentElement('afterend', p);
 })();
